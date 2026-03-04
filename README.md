@@ -1,0 +1,1 @@
+This is a fake news detection model that uses key words as keys to determine whether or not an article of text is exaggerating, spreading misinformation, or spinning something out of context. The main goal of this model is to help ensure that the content we consume can be filtered as being truthful and that those that are not will be flagged.
